@@ -1,0 +1,8 @@
+Tu entrega se realizó correctamente. successful!
+Curso: UAI-CM-T-UN-T7-17-18-2026-091-2-A-N-00044712-2, T7-17-18 - INTRODUCCIÓN A LA PROGRAMACIÓN WEB
+Evaluación: Entrega del trabajo práctico: Desarrollo de una página web
+
+Fecha de entrega: 17/11/26 19:38 (UTC-3)
+Tamaño de entrega: undefined
+Remitente: Lucas Omar Povolo
+Número de confirmación: 7484caed9b2645b58e57dfcb6998c709

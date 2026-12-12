@@ -312,6 +312,12 @@ const DatosMenuEstaticos = [
         nombre: "MS Learn - Azure Fundamentals",
         url: "https://learn.microsoft.com/es-es/training/azure/",
       },
+            {
+        nombre: "Práctica Final IPW",
+        url: "https://ozhammar.github.io/Final-IPW/",
+      },
+
+      
     ],
   },
 ];
